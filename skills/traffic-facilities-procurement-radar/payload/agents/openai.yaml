@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "交通设施招采商机雷达"
+display_name_en: "Traffic Facilities Procurement Radar"
+short_description: "发现交通设施招采线索并按原文核验"
+description: "查询交通设施招采公告，区分供货施工、养护与道路主体工程；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $traffic-facilities-procurement-radar 查找交通设施招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天交通设施招采公告，先看第1页。"
+  - "查江苏交通设施项目，核验设施清单和实施范围。"
+  - "分析近6个月交通设施招采公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide traffic facilities procurement notices from the past 30 days, starting with page one."
+  - "Find traffic facilities projects in Jiangsu and verify facility lists and implementation scope."
+  - "Analyze the regional distribution of traffic facilities procurement notices over six months, stating sample limits."
+interface:
+  display_name: "交通设施招采商机雷达"
+  short_description: "发现交通设施招采线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $traffic-facilities-procurement-radar 查找交通设施招采线索。"
